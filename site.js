@@ -92,7 +92,7 @@
   };
 
   /* ---------- HEADER + FOOTER (same on every page) ---------- */
-  const LINKS = [['Shop','shop.html'],['Desk','shop.html?cat=desk'],['Light','shop.html?cat=light'],['Tech','shop.html?cat=tech'],['Carry','shop.html?cat=carry']];
+  const LINKS = [['Shop','shop.html'], ['Build My Desk', 'build.html'],['Desk','shop.html?cat=desk'],['Light','shop.html?cat=light'],['Tech','shop.html?cat=tech'],['Carry','shop.html?cat=carry']];
   const I = {
     s: '<svg viewBox="0 0 24 24" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
     u: '<svg viewBox="0 0 24 24" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>',

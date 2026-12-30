@@ -4,6 +4,7 @@
 #main .toolbar label{display:flex;flex-direction:column;gap:8px;margin:0}
 #main .toolbar select,#main #budget{height:44px;margin:0}
 #main #budget{width:min(280px,80vw);accent-color:var(--accent,#ff5a1f)}
+#main #budget{flex:none;padding:0;border:0;background:transparent}
 #main .summary{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:0 0 24px;padding:12px 16px;border:1px solid rgba(128,128,128,.3);border-radius:var(--radius,6px)}
 #main .summary p{margin:0;font-weight:700}
 #main #picks img{border-radius:var(--radius,6px)}
@@ -16,5 +17,4 @@
 <label><span>Budget: <b id="bval"></b></span><input id="budget" type="range" min="1000" max="10000" step="500" value="5000"></label></div>
 <div class="summary"><p id="sum" role="status"></p><button class="btn accent" id="addall" type="button">Add setup to bag</button></div>
 <div class="grid" id="picks"></div>
-
 </div></div></main><div id="ftr"></div><div id="toast" class="toast" role="status"></div></body></html>
